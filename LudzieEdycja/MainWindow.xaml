@@ -1,0 +1,32 @@
+﻿<Window x:Class="LudzieEdycja.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LudzieEdycja"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel>
+        <DataGrid ItemsSource="{Binding osoby}" AutoGenerateColumns="False" SelectedItem="{Binding wybranaOsoba}" x:Name="osobyGrid">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Imie" Binding="{Binding Imie}">
+
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Nazwisko" Binding="{Binding Nazwisko}">
+
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Data Urodzenia" Binding="{Binding DataUr}">
+
+                </DataGridTextColumn>
+                <DataGridCheckBoxColumn Header="Student" Binding="{Binding Student}">
+
+                </DataGridCheckBoxColumn>
+                <DataGridTextColumn Header="Data Urodzenia" Binding="{Binding Wzrost}">
+
+                </DataGridTextColumn>
+
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button x:Name="dodaj" Click="dodaj_Click" Content="Dodaj"/>
+    </StackPanel>
+</Window>
